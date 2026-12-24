@@ -946,7 +946,7 @@ requirement enforced, before any freeze is called.
 
 [^zip-0280]: [ZIP 280: Deployment of the NU8 Network Upgrade](zip-0280.md)
 
-[^zip-0318]: [ZIP 318: Orchard to Ironwood Migration](zip-0318.md)
+[^zip-0318]: [ZIP 318: Migration between Shielded Pools](zip-0318.md)
 
 [^zip-2003]: [ZIP 2003: Disallow version 4 transactions](zip-2003.rst)
 

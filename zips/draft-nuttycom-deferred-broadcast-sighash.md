@@ -975,6 +975,6 @@ None yet.
 
 [^zip-0312-pr1459]: [ZIP 312: Key generation: DKG base point, recovery data, several spends, clarifications (zcash/zips pull request 1459)](https://github.com/zcash/zips/pull/1459)
 
-[^zip-0318]: [ZIP 318: Orchard to Ironwood Migration](zip-0318.md)
+[^zip-0318]: [ZIP 318: Migration between Shielded Pools](zip-0318.md)
 
 [^zip-0374]: [ZIP 374: Partially Created Zcash Transaction Format](zip-0374.md)
